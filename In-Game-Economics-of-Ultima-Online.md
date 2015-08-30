@@ -21,7 +21,7 @@
 
 <table align=right valign=top>
 <tr>
-	<td><IMG SRC="image1.jpg" HSPACE=12 VSPACE=6 ALIGN=RIGHT WIDTH=320 HEIGHT=241></td>
+	<td><IMG SRC="http://www.mine-control.com/zack/uoecon/image1.jpg" HSPACE=12 VSPACE=6 ALIGN=RIGHT WIDTH=320 HEIGHT=241></td>
 	<td rowspan=2>&nbsp;</td>
 </tr>
 <tr>
@@ -44,7 +44,7 @@
 
 <table align=right valign=top>
 <tr>
-	<td><IMG SRC="image3.gif" HSPACE=12 VSPACE=6 ALIGN=RIGHT width="226" height="276"></td>
+	<td><IMG SRC="http://www.mine-control.com/zack/uoecon/image3.gif" HSPACE=12 VSPACE=6 ALIGN=RIGHT width="226" height="276"></td>
 	<td rowspan=2>&nbsp;</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 
 <table align=right valign=top>
 <tr>
-	<td><IMG SRC="image4.jpg" HSPACE=12 VSPACE=6 ALIGN=RIGHT width="91" height="132"></td>
+	<td><IMG SRC="http://www.mine-control.com/zack/uoecon/image4.jpg" HSPACE=12 VSPACE=6 ALIGN=RIGHT width="91" height="132"></td>
 	<td rowspan=2>&nbsp;</td>
 </tr>
 <tr>
@@ -350,11 +350,11 @@
 <H1>Chapter 4.  The Macroeconomic Design</H1>
 
 <P ALIGN="CENTER">
-<IMG SRC="image5.gif" width="582" height="659">
+<IMG SRC="http://www.mine-control.com/zack/uoecon/image5.gif" width="582" height="659">
 <B><P ALIGN="CENTER">Figure 1. Original Economic Flow</b></p>
 <hr>
 <P ALIGN="CENTER">
-<IMG SRC="image6.gif" width="612" height="782" ></P>
+<IMG SRC="http://www.mine-control.com/zack/uoecon/image6.gif" width="612" height="782" ></P>
 <B><P ALIGN="CENTER">Figure 2. Revised Economic Flow</b></p>
 
 <P ALIGN="JUSTIFY">&nbsp;</P>
@@ -463,7 +463,7 @@
 
 <table align=center valign=top>
 <tr>
-	<td><IMG SRC="image7.jpg" HSPACE=12 VSPACE=6 ALIGN=RIGHT width="400" height="400"></td>
+	<td><IMG SRC="http://www.mine-control.com/zack/uoecon/image7.jpg" HSPACE=12 VSPACE=6 ALIGN=RIGHT width="400" height="400"></td>
 	<td rowspan=2>&nbsp;</td>
 </tr>
 <tr>
@@ -510,7 +510,7 @@
 <H2>Over-Production</H2>
 <dir>
 <P ALIGN="JUSTIFY">As explained earlier, skills improve through use. For a manufacturing profession such as tailoring or smithing, players are motivated to improve skills because it will allow them to make better items for themselves on-demand in the future.  Thus players, in the process of training, produce huge numbers of item regardless of whether there is a market for them.  This, combined with the effects of macroing and the fact that some players create items for the shear fun of it, conspire to shift the supply curve to the right.  This results overproduction and deflated prices of many basic goods.  (Figure 3)</P>
-<P ALIGN="CENTER"><IMG SRC="image8.gif" width="399" height="255" ></P>
+<P ALIGN="CENTER"><IMG SRC="http://www.mine-control.com/zack/uoecon/image8.gif" width="399" height="255" ></P>
 <B><P ALIGN="CENTER">Figure 3.  Shifted supply curve</P>
 </B><P ALIGN="JUSTIFY">Complicating this oversupply problem in <I>UO</I> is that the players expect to make a profit for their labor regardless of whether or not there is a market for it.  A tailor may create a large number of shirts and then take them to an NPC shopkeeper to sell.  The shopkeeper, already storing a pile of identical shirts which he can’t sell, refuses to buy more.  Many players will report this is a bug!  They will claim (with some justification) that the game encouraged them to produce but they didn’t make a profit!  In other words, players expect a free ride.</P>
 <P ALIGN="JUSTIFY">The psychology of this is interesting.  In the real world, these people would not expect a shopkeeper to buy goods which were in massive oversupply; and even if they did, who would they complain to?  There are several explanations for this profit expectation</P>
@@ -534,7 +534,7 @@
 <P ALIGN="JUSTIFY">An interesting analog can be drawn here between these virtual subsidization efforts and the efforts made in the real world to help developing nations.</P>
 <P ALIGN="JUSTIFY">Another major exception to the rule that NPCs did not supply things that players wanted is magical reagents.  Shopkeepers are the only source of reagents.  It was not long before a group of players realized that they could corner the market in this valuable commodity.  (In fact, some of the first people to try this were actually employees at a rival computer game company.)  This group became highly efficient at the process of buying up all the reagents available at every store.  They had to devise secure warehousing as well as a scheme for dividing up the inventory for redistribution.  On the one hand, this scheme created an very interesting player event, the kind of thing a game designer hopes will be possible within the rules.  On the other hand, while it amused a minority, it annoyed the majority who demanded that Origin stop the Mafia.</P>
 <P ALIGN="JUSTIFY"></P>
-<P ALIGN="CENTER"><IMG SRC="image9.gif" width="346" height="259" ></P>
+<P ALIGN="CENTER"><IMG SRC="http://www.mine-control.com/zack/uoecon/image9.gif" width="346" height="259" ></P>
 <B><P ALIGN="CENTER">Figure 4.  Simplified view of two parallel economies</P>
 </B><P ALIGN="JUSTIFY">In practice, there are really two economies within <I>UO</I> as diagramed in figure 4.  The NPC-to-player economy involves the flow of goods and services between NPCs, players, and resources.  The second economy is the exchange between players.  The NPC economy was intended only to augment the player-to-player economy – to supply those things which it didn’t make sense for the players to produce and to stimulate adventuring.  One thing is clear: managing the non-player economy is extremely difficult.  To put the matter in real world terms: <I>central planning doesn’t work</I>.</P>
 <P ALIGN="JUSTIFY"></P>
@@ -585,7 +585,7 @@
 <B><LI>Eliminate the improve-by-doing system; replace with pay-to-improve.  </B>A major change in mindset would also effectively combat over-supply – instead of improving skills through use, have at least some skills improve though training or magic which must be <I>paid for in gold</I>.  This gold would be obtainable through item sales to NPCs and recycle bins both of which are politically acceptable item drains.  This design has the added benefit of cycling more of the economy through gold, which makes the job of monitoring and regulating the economy easier and more realistic.  Figure 5 demonstrates this.</LI>
 </UL>
 
-<B><P ALIGN="CENTER"><IMG SRC="image10.gif" width="245" height="216"></P>
+<B><P ALIGN="CENTER"><IMG SRC="http://www.mine-control.com/zack/uoecon/image10.gif" width="245" height="216"></P>
 <P ALIGN="CENTER">Figure 5.  Alternative macro-economy.<BR>
 Skills purchased with gold instead of improve-by-doing.</P>
 </dir>
